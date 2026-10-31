@@ -1,0 +1,178 @@
+{
+ "per_guest": {
+  "starters_pieces": 3,
+  "mains_servings": 0.9,
+  "breads_pieces": 2.5,
+  "rice_servings": 0.5,
+  "dessert_pieces": 2,
+  "extras_servings": 0.5
+ },
+ "nonveg_guest_split": {
+  "veg_share": 0.4,
+  "nonveg_share": 0.6
+ },
+ "serves": {
+  "portion_defaults": {
+   "qtr": 1,
+   "half": 2,
+   "full": 4,
+   "single": 2,
+   "5pc": 5,
+   "8pc": 8
+  },
+  "starter_pieces_by_name": {
+   "Tandoori Chicken": {
+    "qtr": 2,
+    "half": 4,
+    "full": 8
+   },
+   "Tandoori Chicken (Butter Fry)": {
+    "half": 4,
+    "full": 8
+   },
+   "Afghani Chicken": {
+    "half": 4,
+    "full": 8
+   },
+   "Bhatti Chicken": {
+    "half": 4,
+    "full": 8
+   },
+   "Dhaniya Chicken": {
+    "half": 4,
+    "full": 8
+   },
+   "Chicken Tangri (4 pc)": {
+    "single": 4
+   },
+   "Chicken Seekh Kabab": {
+    "single": 4
+   },
+   "Chicken Seekh (Butter Fry)": {
+    "single": 4
+   },
+   "Mutton Seekh Kabab": {
+    "single": 4
+   },
+   "Mutton Seekh (Butter Fry)": {
+    "single": 4
+   },
+   "Tandoori Soya Chaap": {
+    "single": 4
+   },
+   "Soya Achari Chaap": {
+    "single": 4
+   },
+   "Chatpata Soya Chaap": {
+    "single": 4
+   },
+   "Soya Bhatti Chaap": {
+    "single": 4
+   },
+   "Afghani Malai Chaap": {
+    "single": 4
+   },
+   "Paneer Tikka (4 pc)": {
+    "single": 4
+   },
+   "Paneer Tikka Achaari (4 pc)": {
+    "single": 4
+   },
+   "Mushroom Bhatti Tikka": {
+    "single": 6
+   },
+   "Mushroom Lal Tikka": {
+    "single": 6
+   },
+   "Paneer (1 Roll)": {
+    "single": 2
+   },
+   "Veg Platter: Bhatti Chaap (3p) + Paneer Tikka (2p) + Mushroom Tikka (5p)": {
+    "single": 10
+   },
+   "Non-Veg Platter: Tandoori Chicken (2p) + Chicken Tikka (3p) + Chicken/Mutton Seekh (1p)": {
+    "single": 6
+   }
+  },
+  "roll_pieces": {
+   "half": 2,
+   "full": 4
+  },
+  "mains_by_name": {
+   "Mutton Rogan Josh (2/4 pc)": {
+    "half": 2,
+    "full": 4
+   },
+   "Mutton Rara (2/4 pc)": {
+    "half": 2,
+    "full": 4
+   },
+   "Brain Masala": {
+    "half": 1,
+    "full": 2
+   },
+   "Mix Malwa (Gurda, Kaleji, Kabab & Chicken)": {
+    "single": 3
+   },
+   "Garlic Chicken Tikka Punjabi Style (6 pc)": {
+    "single": 3
+   },
+   "Chicken Tikka Tawa (6 pc)": {
+    "single": 3
+   },
+   "Chicken Tikka with Brain": {
+    "single": 3
+   }
+  },
+  "rice_by_name": {
+   "Rice": {
+    "single": 2
+   },
+   "Mutton Biryani (2 pc)": {
+    "single": 2
+   },
+   "Chicken Biryani (2 pc)": {
+    "single": 2
+   },
+   "Chicken Biryani (Boneless, 3 pc)": {
+    "single": 2
+   },
+   "Biryani Rice (Non-Veg, with gravy)": {
+    "half": 1,
+    "full": 2
+   }
+  },
+  "bread_units_by_name": {
+   "Chicken Stuffed Naan/Paratha": 2,
+   "Mutton Stuffed Naan/Paratha": 2,
+   "Paneer Onion Stuffed Naan/Paratha": 2,
+   "Lachha Parantha": 1.5,
+   "Mirchi Parantha (Lal/Hari)": 1.5,
+   "Pudina Parantha": 1.5,
+   "Garlic Parantha": 1.5,
+   "Plain Naan": 1.5,
+   "Butter Naan": 1.5,
+   "Garlic Naan": 1.5
+  },
+  "extras_by_name": {
+   "Chicken Clear Soup": {
+    "single": 1
+   },
+   "Chicken Masala Soup": {
+    "single": 1
+   },
+   "Extra Curry (Shahi Paneer)": {
+    "single": 3
+   },
+   "Extra Curry (Chicken Gravy)": {
+    "single": 3
+   },
+   "Extra Curry (Kali Mirch)": {
+    "single": 3
+   },
+   "Extra Curry (Meat)": {
+    "single": 3
+   }
+  }
+ }
+}

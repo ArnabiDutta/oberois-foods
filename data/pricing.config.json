@@ -1,0 +1,105 @@
+{
+ "currency": "INR",
+ "online_markup": {
+  "enabled": true,
+  "multiplier": 1.5,
+  "round_up_to_nearest": 5
+ },
+ "ordering_modes": {
+  "custom_spread": {
+   "label": "Build Your Spread",
+   "unit": "guest",
+   "min_guests": 10,
+   "min_lead_time_hours": 24
+  },
+  "custom_thali": {
+   "label": "Design Your Thali",
+   "unit": "plate",
+   "min_plates": 5,
+   "min_lead_time_hours": 24
+  },
+  "special_thali_preset": {
+   "label": "Special Thali",
+   "unit": "plate",
+   "min_plates": 5,
+   "min_lead_time_hours": 24
+  },
+  "quick_match": {
+   "label": "Quick Match wizard"
+  }
+ },
+ "bulk_tiers": {
+  "thali": [
+   {
+    "min_units": 1,
+    "label": "Standard",
+    "flat_off_per_unit": 0
+   },
+   {
+    "min_units": 25,
+    "label": "Get-together",
+    "flat_off_per_unit": 25
+   },
+   {
+    "min_units": 50,
+    "label": "Party",
+    "flat_off_per_unit": 50
+   },
+   {
+    "min_units": 100,
+    "label": "Banquet",
+    "flat_off_per_unit": 75
+   }
+  ],
+  "spread": [
+   {
+    "min_units": 1,
+    "label": "Standard",
+    "flat_off_per_unit": 0
+   },
+   {
+    "min_units": 25,
+    "label": "Get-together",
+    "flat_off_per_unit": 60
+   },
+   {
+    "min_units": 50,
+    "label": "Party",
+    "flat_off_per_unit": 120
+   },
+   {
+    "min_units": 100,
+    "label": "Banquet",
+    "flat_off_per_unit": 160
+   }
+  ]
+ },
+ "delivery": {
+  "free_radius_km": 7,
+  "distance_method": "straight-line (haversine), shown as approximate",
+  "beyond_radius": "Delivery by Porter / Uber at actual cost, confirmed on WhatsApp before any payment."
+ },
+ "peak_dates": {
+  "dates": [
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-14",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-31",
+   "2027-01-13",
+   "2027-01-14"
+  ]
+ },
+ "no_loss_floor": {
+  "min_multiple_of_store_price": 1.2
+ },
+ "thali_portions": {
+  "main_factor": 0.25,
+  "starter_factor": 0.25,
+  "rice_factor": 0.4,
+  "bread": "per piece at menu price",
+  "dessert": "per piece at menu price"
+ }
+}

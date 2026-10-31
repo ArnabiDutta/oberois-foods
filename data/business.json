@@ -1,0 +1,39 @@
+{
+ "name": "Oberoi's",
+ "legal_display_name": "Oberoi's Foods",
+ "tagline": "The Destination of Taste",
+ "fssai_license": "23320010000633",
+ "address": {
+  "line": "Shop 85, Defence Colony Flyover Market, Lajpat Nagar, New Delhi 110024",
+  "nearest_metro": "Jangpura (about 0.4 km)"
+ },
+ "phones": [
+  "9811337624",
+  "9899192474",
+  "9953090973",
+  "9319330974"
+ ],
+ "payments_accepted": [
+  "GPay",
+  "Paytm"
+ ],
+ "hours": {
+  "closed": "Tuesday",
+  "open": "12:00",
+  "close": "23:30",
+  "closed_weekday": 2
+ },
+ "delivery_offer": "Free delivery within 7 km.",
+ "gst": "As applicable.",
+ "links": {
+  "zomato": "https://www.zomato.com/ncr/oberois-defence-colony-new-delhi/order",
+  "swiggy": "https://www.swiggy.com/city/delhi/oberois-flyover-market-defence-colony-rest274558",
+  "justdial": "https://www.justdial.com/Delhi/Oberois-Near-Deez-Biryani-Lajpat-Nagar/011PXX11-XX11-110901142952-J2F2_BZDET",
+  "google_maps": "https://www.google.com/maps/search/?api=1&query=Oberoi%27s%20Foods%2C%2085%20Defence%20Colony%20Flyover%20Market%2C%20New%20Delhi%20110024"
+ },
+ "whatsapp": "9811337624",
+ "geo": {
+  "lat": 28.5778,
+  "lng": 77.2389
+ }
+}

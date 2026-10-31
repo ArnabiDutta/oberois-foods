@@ -1,0 +1,37 @@
+{
+ "by_name": {
+  "Dal Makhani": 230,
+  "Dal Handi": 190,
+  "Shahi Paneer": 300,
+  "Kadhai Paneer": 260,
+  "Tawa Paneer": 280,
+  "Paneer Butter Masala": 310,
+  "Kali Mirchi Cream Paneer": 320,
+  "Butter Chicken": 290,
+  "Chicken Curry": 230,
+  "Kadhai Chicken": 240,
+  "Handi Chicken": 250,
+  "Rice": 200,
+  "Gulab Jamun": 150,
+  "Tandoori Roti": 110,
+  "Rumali Roti": 100,
+  "Butter Roti": 140,
+  "Plain Naan": 250,
+  "Butter Naan": 290,
+  "Garlic Naan": 290,
+  "Lachha Parantha": 300,
+  "Garlic Roti": 140,
+  "Kali/Hari Mirch Roti": 130
+ },
+ "by_category": {
+  "veg-nazrana": 260,
+  "indian-curries": 260,
+  "chefs-special": 280,
+  "tawa-mania": 300,
+  "tandoori-delight": 180,
+  "special-biryani": 330,
+  "breads": 200,
+  "stuffed": 320,
+  "desserts": 150
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "categories": [
+  {
+   "id": "tandoori-delight",
+   "name": "Tandoori Delight",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Tandoori Chicken",
+       "prices": {
+        "qtr": 180,
+        "half": 320,
+        "full": 490
+       }
+      },
+      {
+       "name": "Tandoori Chicken (Butter Fry)",
+       "prices": {
+        "half": 360,
+        "full": 530
+       }
+      },
+      {
+       "name": "Afghani Chicken",
+       "prices": {
+        "half": 350,
+        "full": 550
+       }
+      },
+      {
+       "name": "Bhatti Chicken",
+       "prices": {
+        "half": 350,
+        "full": 550
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Dhaniya Chicken",
+       "prices": {
+        "half": 350,
+        "full": 550
+       }
+      },
+      {
+       "name": "Chicken Tikka",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Chicken Tikka (Butter Fry)",
+       "prices": {
+        "5pc": 330,
+        "8pc": 450
+       }
+      },
+      {
+       "name": "Chicken Tikka Malai",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Chicken Kali Mirch Tikka",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Bhatti Chicken Tikka",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Chicken Peri Peri Tikka",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Dhaniya Chicken Tikka",
+       "prices": {
+        "5pc": 300,
+        "8pc": 400
+       }
+      },
+      {
+       "name": "Chicken Tangri (4 pc)",
+       "prices": {
+        "single": 320
+       }
+      },
+      {
+       "name": "Chicken Seekh Kabab",
+       "prices": {
+        "single": 260
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Chicken Seekh (Butter Fry)",
+       "prices": {
+        "single": 290
+       }
+      },
+      {
+       "name": "Mutton Seekh Kabab",
+       "prices": {
+        "single": 290
+       }
+      },
+      {
+       "name": "Mutton Seekh (Butter Fry)",
+       "prices": {
+        "single": 320
+       }
+      }
+     ]
+    },
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Tandoori Soya Chaap",
+       "prices": {
+        "single": 220
+       }
+      },
+      {
+       "name": "Soya Achari Chaap",
+       "prices": {
+        "single": 230
+       }
+      },
+      {
+       "name": "Chatpata Soya Chaap",
+       "prices": {
+        "single": 230
+       }
+      },
+      {
+       "name": "Soya Bhatti Chaap",
+       "prices": {
+        "single": 240
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Afghani Malai Chaap",
+       "prices": {
+        "single": 250
+       }
+      },
+      {
+       "name": "Paneer Tikka (4 pc)",
+       "prices": {
+        "single": 280
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Paneer Tikka Achaari (4 pc)",
+       "prices": {
+        "single": 280
+       }
+      },
+      {
+       "name": "Mushroom Bhatti Tikka",
+       "prices": {
+        "single": 260
+       }
+      },
+      {
+       "name": "Mushroom Lal Tikka",
+       "prices": {
+        "single": 260
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soup",
+   "name": "Soup",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Chicken Clear Soup",
+       "prices": {
+        "single": 70
+       }
+      },
+      {
+       "name": "Chicken Masala Soup",
+       "prices": {
+        "single": 90
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rumali-rolls",
+   "name": "Rumali Rolls",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Paneer (1 Roll)",
+       "prices": {
+        "single": 180
+       }
+      },
+      {
+       "name": "Soya Chaap",
+       "prices": {
+        "half": 150,
+        "full": 270
+       }
+      },
+      {
+       "name": "Soya Bhatti Chaap",
+       "prices": {
+        "half": 150,
+        "full": 290
+       }
+      },
+      {
+       "name": "Soya Bhatti Chaap Masala",
+       "prices": {
+        "half": 160,
+        "full": 300
+       }
+      },
+      {
+       "name": "Soya Afghani Chaap",
+       "prices": {
+        "half": 160,
+        "full": 300
+       },
+       "bestseller": true
+      }
+     ]
+    },
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Chicken Seekh",
+       "prices": {
+        "half": 170,
+        "full": 320
+       }
+      },
+      {
+       "name": "Chicken Seekh Masala",
+       "prices": {
+        "half": 180,
+        "full": 330
+       }
+      },
+      {
+       "name": "Mutton Seekh",
+       "prices": {
+        "half": 180,
+        "full": 330
+       }
+      },
+      {
+       "name": "Mutton Seekh Masala",
+       "prices": {
+        "half": 190,
+        "full": 340
+       }
+      },
+      {
+       "name": "Chicken Tikka",
+       "prices": {
+        "half": 200,
+        "full": 380
+       }
+      },
+      {
+       "name": "Chicken Malai Tikka",
+       "prices": {
+        "half": 200,
+        "full": 380
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Bhatti Tikka",
+       "prices": {
+        "half": 200,
+        "full": 380
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special-biryani",
+   "name": "Special Biryani",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Mutton Biryani (2 pc)",
+       "prices": {
+        "single": 400
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Chicken Biryani (2 pc)",
+       "prices": {
+        "single": 350
+       }
+      },
+      {
+       "name": "Chicken Biryani (Boneless, 3 pc)",
+       "prices": {
+        "single": 390
+       }
+      },
+      {
+       "name": "Biryani Rice (Non-Veg, with gravy)",
+       "prices": {
+        "half": 190,
+        "full": 280
+       }
+      }
+     ]
+    },
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Rice",
+       "prices": {
+        "single": 100
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veg-nazrana",
+   "name": "Veg Nazrana",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Shahi Paneer",
+       "prices": {
+        "single": 300
+       }
+      },
+      {
+       "name": "Kadhai Paneer",
+       "prices": {
+        "single": 300
+       }
+      },
+      {
+       "name": "Tawa Paneer",
+       "prices": {
+        "single": 320
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Paneer Butter Masala",
+       "prices": {
+        "single": 320
+       }
+      },
+      {
+       "name": "Kali Mirchi Cream Paneer",
+       "prices": {
+        "single": 320
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Soya Malai Chaap (Brown Gravy)",
+       "prices": {
+        "single": 320
+       }
+      },
+      {
+       "name": "Shahi Butter Chaap",
+       "prices": {
+        "single": 300
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Soya Tawa Chaap",
+       "prices": {
+        "single": 320
+       }
+      },
+      {
+       "name": "Rara Chaap",
+       "prices": {
+        "single": 320
+       }
+      },
+      {
+       "name": "Dal Makhani",
+       "prices": {
+        "single": 250
+       }
+      },
+      {
+       "name": "Dal Handi",
+       "prices": {
+        "single": 270
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tawa-mania",
+   "name": "Tawa Mania",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Mix Malwa (Gurda, Kaleji, Kabab & Chicken)",
+       "prices": {
+        "single": 590
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Tawa Chicken",
+       "prices": {
+        "half": 550,
+        "full": 850
+       }
+      },
+      {
+       "name": "Garlic Chicken Punjabi Style",
+       "prices": {
+        "half": 550,
+        "full": 850
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Garlic Chicken Tikka Punjabi Style (6 pc)",
+       "prices": {
+        "single": 610
+       }
+      },
+      {
+       "name": "Chicken Tikka Tawa (6 pc)",
+       "prices": {
+        "single": 610
+       }
+      },
+      {
+       "name": "Chicken Tikka with Brain",
+       "prices": {
+        "single": 650
+       }
+      },
+      {
+       "name": "Chicken Seekh (Tawa)",
+       "prices": {
+        "single": 380
+       }
+      },
+      {
+       "name": "Mutton Seekh (Tawa)",
+       "prices": {
+        "single": 400
+       }
+      },
+      {
+       "name": "Chicken Tangri (4 pc, Tawa)",
+       "prices": {
+        "single": 450
+       }
+      },
+      {
+       "name": "Keema Kaleji",
+       "prices": {
+        "single": 440
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Brain Masala",
+       "prices": {
+        "half": 370,
+        "full": 510
+       },
+       "bestseller": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-curries",
+   "name": "Indian Curries",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Butter Chicken",
+       "prices": {
+        "qtr": 330,
+        "half": 550,
+        "full": 850
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Handi Chicken",
+       "prices": {
+        "qtr": 330,
+        "half": 550,
+        "full": 850
+       }
+      },
+      {
+       "name": "Kadhai Chicken",
+       "prices": {
+        "qtr": 330,
+        "half": 550,
+        "full": 850
+       }
+      },
+      {
+       "name": "Chicken Curry",
+       "prices": {
+        "qtr": 330,
+        "half": 550,
+        "full": 850
+       }
+      },
+      {
+       "name": "Chicken Rara",
+       "prices": {
+        "half": 650,
+        "full": 950
+       }
+      },
+      {
+       "name": "Mutton Rogan Josh (2/4 pc)",
+       "prices": {
+        "half": 350,
+        "full": 600
+       }
+      },
+      {
+       "name": "Mutton Rara (2/4 pc)",
+       "prices": {
+        "half": 400,
+        "full": 700
+       },
+       "bestseller": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chefs-special",
+   "name": "Chef's Special",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Kali Mirch Cream Chicken",
+       "prices": {
+        "half": 550,
+        "full": 850
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Lemon Chicken",
+       "prices": {
+        "half": 550,
+        "full": 850
+       }
+      },
+      {
+       "name": "Pudina Chicken",
+       "prices": {
+        "half": 550,
+        "full": 850
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breads",
+   "name": "Breads",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Tandoori Roti",
+       "prices": {
+        "single": 20
+       }
+      },
+      {
+       "name": "Rumali Roti",
+       "prices": {
+        "single": 20
+       }
+      },
+      {
+       "name": "Butter Roti",
+       "prices": {
+        "single": 25
+       }
+      },
+      {
+       "name": "Garlic Roti",
+       "prices": {
+        "single": 40
+       }
+      },
+      {
+       "name": "Kali/Hari Mirch Roti",
+       "prices": {
+        "single": 40
+       }
+      },
+      {
+       "name": "Lachha Parantha",
+       "prices": {
+        "single": 60
+       }
+      },
+      {
+       "name": "Mirchi Parantha (Lal/Hari)",
+       "prices": {
+        "single": 80
+       },
+       "bestseller": true
+      },
+      {
+       "name": "Pudina Parantha",
+       "prices": {
+        "single": 80
+       }
+      },
+      {
+       "name": "Garlic Parantha",
+       "prices": {
+        "single": 90
+       }
+      },
+      {
+       "name": "Plain Naan",
+       "prices": {
+        "single": 60
+       }
+      },
+      {
+       "name": "Butter Naan",
+       "prices": {
+        "single": 70
+       }
+      },
+      {
+       "name": "Garlic Naan",
+       "prices": {
+        "single": 90
+       },
+       "bestseller": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stuffed",
+   "name": "Stuffed (New)",
+   "groups": [
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Chicken Stuffed Naan/Paratha",
+       "prices": {
+        "single": 150
+       }
+      },
+      {
+       "name": "Mutton Stuffed Naan/Paratha",
+       "prices": {
+        "single": 180
+       }
+      }
+     ]
+    },
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Paneer Onion Stuffed Naan/Paratha",
+       "prices": {
+        "single": 110
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "platters",
+   "name": "Platters (New)",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Veg Platter: Bhatti Chaap (3p) + Paneer Tikka (2p) + Mushroom Tikka (5p)",
+       "prices": {
+        "single": 300
+       }
+      }
+     ]
+    },
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Non-Veg Platter: Tandoori Chicken (2p) + Chicken Tikka (3p) + Chicken/Mutton Seekh (1p)",
+       "prices": {
+        "single": 450
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "special-thali",
+   "name": "Special Thali",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Special Veg Thali",
+       "prices": {
+        "single": 250
+       },
+       "preorder_days": 1,
+       "min_qty": 5,
+       "display_name": "Classic Veg Thali",
+       "contents": [
+        "Shahi Paneer",
+        "Dal Makhani",
+        "Rice",
+        "Tandoori Roti x2",
+        "Gulab Jamun"
+       ]
+      }
+     ]
+    },
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Special Non-Veg Thali",
+       "prices": {
+        "single": 350
+       },
+       "preorder_days": 1,
+       "min_qty": 5,
+       "display_name": "Classic Non-Veg Thali",
+       "contents": [
+        "Chicken Seekh Kabab (thali portion)",
+        "Butter Chicken",
+        "Dal Makhani",
+        "Rice",
+        "Tandoori Roti x2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extra-curry",
+   "name": "Extra Curry",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Extra Curry (Shahi Paneer)",
+       "prices": {
+        "single": 190
+       }
+      }
+     ]
+    },
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Extra Curry (Chicken Gravy)",
+       "prices": {
+        "single": 180
+       }
+      },
+      {
+       "name": "Extra Curry (Kali Mirch)",
+       "prices": {
+        "single": 200
+       }
+      },
+      {
+       "name": "Extra Curry (Meat)",
+       "prices": {
+        "single": 220
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Gulab Jamun",
+       "prices": {
+        "single": 30
+       },
+       "unit": "pc"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

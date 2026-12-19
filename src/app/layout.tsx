@@ -11,7 +11,7 @@ const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "sw
 
 const SITE = "https://arnabidutta.github.io/oberois-foods";
 const TITLE = "Oberoi's Foods · Tandoor & curries for every party";
-const DESC = "Order bulk tandoor, curries, meal boxes and custom thalis from Oberoi's, Defence Colony Flyover Market, New Delhi. Plan food for 10 to 500 guests in minutes. Free delivery within 7 km.";
+const DESC = "Order bulk tandoor, curries, meal boxes and custom thalis from Oberoi's, Defence Colony Flyover Market, New Delhi. Plan food for 10 to 500 guests in minutes. Free delivery within 3 km.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

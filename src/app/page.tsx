@@ -62,7 +62,7 @@ export default function Home() {
           ))}
           <li>No platform fee</li>
           <li>No packaging charge</li>
-          <li>Free delivery within 7 km</li>
+          <li>Free delivery within 3 km</li>
         </ul>
       </section>
 

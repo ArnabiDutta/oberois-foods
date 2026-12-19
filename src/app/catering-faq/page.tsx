@@ -30,7 +30,7 @@ const groups: { id: string; label: string; qa: [string, React.ReactNode][] }[] =
   {
     id: "pricing", label: "Pricing & GST", qa: [
       ["How do bulk savings work?", <>Flat rupees off, not percentages. Thalis: ₹{T.thali[1].flat_off_per_unit} off a plate from {T.thali[1].min_units} plates, ₹{T.thali[2].flat_off_per_unit} from {T.thali[2].min_units}, ₹{T.thali[3].flat_off_per_unit} from {T.thali[3].min_units}. Spreads: ₹{T.spread[1].flat_off_per_unit} off a guest from {T.spread[1].min_units} guests, ₹{T.spread[2].flat_off_per_unit} from {T.spread[2].min_units}, ₹{T.spread[3].flat_off_per_unit} from {T.spread[3].min_units}. On a few very low-priced plates the saving is smaller, and the site shows you exactly what you get.</>],
-      ["Are there extra charges?", <>No platform fee and no packaging charge. Delivery is free within 7 km.</>],
+      ["Are there extra charges?", <>No platform fee and no packaging charge. Delivery is free within 3 km.</>],
       ["Are prices inclusive of GST?", <>No. Prices on the site exclude GST, which is added as applicable on the final bill.</>],
       ["Can I get a GST invoice for my company?", <>Yes. Add your company name and GSTIN at checkout and we&rsquo;ll issue a GST bill.</>],
       ["How do I pay?", <>After we confirm your order on WhatsApp, we share UPI details (GPay, Paytm and all UPI apps). For orders above ₹10,000 we ask for 50% in advance to lock your date, and the rest on delivery. Nothing is charged before we confirm.</>],
@@ -38,7 +38,7 @@ const groups: { id: string; label: string; qa: [string, React.ReactNode][] }[] =
   },
   {
     id: "delivery", label: "Delivery", qa: [
-      ["Where do you deliver?", <>Free within 7 km of the shop (Lajpat Nagar, Defence Colony, Jangpura, South Ex, Nizamuddin, Greater Kailash, Kalkaji and around). Further away, we send it by Porter or Uber at actual cost and tell you the fee on WhatsApp before you pay.</>],
+      ["Where do you deliver?", <>Free within 3 km of the shop (Defence Colony, Lajpat Nagar, Jangpura, Andrews Ganj, Bhogal, Amar Colony and nearby). Further away, we send it by Porter or Uber at actual cost and tell you the fee on WhatsApp before you pay.</>],
       ["Can I pick it up?", <>Yes. Choose your time and add &ldquo;pickup&rdquo; in the notes. We&rsquo;re at Shop 85, Defence Colony Flyover Market, near Jangpura metro.</>],
       ["How is the food packed?", <>In sealed, food-grade containers, with each dish labelled.</>],
     ],

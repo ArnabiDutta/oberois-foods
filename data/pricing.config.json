@@ -75,7 +75,7 @@
   ]
  },
  "delivery": {
-  "free_radius_km": 7,
+  "free_radius_km": 3,
   "distance_method": "straight-line (haversine), shown as approximate",
   "beyond_radius": "Delivery by Porter / Uber at actual cost, confirmed on WhatsApp before any payment."
  },

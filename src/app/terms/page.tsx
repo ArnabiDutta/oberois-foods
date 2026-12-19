@@ -46,7 +46,7 @@ export default function Terms() {
 
       <h2 id="delivery">Delivery</h2>
       <ul>
-        <li>Free within 7 km of the shop (straight-line distance). Beyond that, delivery is by a third-party service such as Porter or Uber at actual cost, which we tell you before you pay.</li>
+        <li>Free within 3 km of the shop (straight-line distance). Beyond that, delivery is by a third-party service such as Porter or Uber at actual cost, which we tell you before you pay.</li>
         <li>We aim to deliver within the slot you choose. Traffic and weather can cause delays; we&rsquo;ll keep you updated on WhatsApp.</li>
         <li>Please check the order on arrival and tell us about any problem within 2 hours.</li>
       </ul>

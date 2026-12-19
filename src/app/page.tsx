@@ -11,7 +11,7 @@ import { MapEmbed } from "@/components/MapEmbed";
 import { Reveal } from "@/components/Reveal";
 
 export default function Home() {
-  const best = DISHES.filter((d) => d.bestseller && d.group !== "presets").sort((a, b) => Number(!!b.image) - Number(!!a.image)).slice(0, 10);
+  const best = DISHES.filter((d) => d.bestseller && d.group !== "presets" && d.group !== "boxes").sort((a, b) => Number(!!b.image) - Number(!!a.image)).slice(0, 10);
   return (
     <>
       {/* HERO */}
@@ -91,8 +91,12 @@ export default function Home() {
         <div className="mx-auto max-w-[1400px] px-4 md:px-8 pt-24 md:pt-32">
           <div className="flex items-end justify-between gap-6">
             <h2 className="display text-6xl md:text-8xl">The ones people come back for.</h2>
-            <Link href="/menu/" className="btn btn-ink shrink-0 hidden md:inline-flex">Full menu →</Link>
+            <div className="flex flex-col md:flex-row items-start md:items-center gap-3">
+              <Link href="/menu/#cat-meal-boxes" className="btn btn-yellow shrink-0 hidden md:inline-flex">Meal boxes · from ₹199 →</Link>
+              <Link href="/menu/" className="btn btn-ink shrink-0 hidden md:inline-flex">Full menu →</Link>
+            </div>
           </div>
+          <p className="mt-4 text-mute md:hidden"><Link href="/menu/#cat-meal-boxes" className="font-bold underline">Meal boxes for the office →</Link></p>
         </div>
         <ul className="mt-12 pb-24 md:pb-32 flex gap-5 overflow-x-auto no-scrollbar snap-x px-4 md:px-8 xl:px-[max(2rem,calc((100vw-1400px)/2+2rem))]">
           {best.map((d) => {

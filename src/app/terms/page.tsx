@@ -18,7 +18,7 @@ export default function Terms() {
       <ul>
         <li>The website prepares an order request. An order is only accepted when we confirm it to you on WhatsApp or by phone.</li>
         <li>Every order needs at least 24 hours&rsquo; notice. We don&rsquo;t deliver on Tuesdays.</li>
-        <li>Minimums: spreads {M.custom_spread.min_guests} guests; thalis {M.custom_thali.min_plates} plates (including Classic Thalis).</li>
+        <li>Minimums: spreads {M.custom_spread.min_guests} guests; thalis {M.custom_thali.min_plates} plates (including Classic Thalis); meal boxes 10 boxes.</li>
         <li>Suggested quantities are estimates based on typical appetites. You choose the final quantities.</li>
       </ul>
 

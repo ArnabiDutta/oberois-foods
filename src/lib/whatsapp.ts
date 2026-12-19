@@ -16,8 +16,8 @@ export function orderRef(nowMs = Date.now()) {
   return `OB-${ymd}-${rand}`;
 }
 
-/** Compact order message (kept short so very large spreads still fit in one WhatsApp message). */
-export function orderMessage(ref: string, cart: CartItem[], c: Checkout) {
+/** Full order summary, split into WhatsApp-safe parts (never drops dishes). */
+export function orderMessages(ref: string, cart: CartItem[], c: Checkout): string[] {
   const t = cartTotals(cart);
   const L: string[] = [`*New order ${ref}*`, ""];
   for (const { item, p } of t.priced) {
@@ -45,7 +45,27 @@ export function orderMessage(ref: string, cart: CartItem[], c: Checkout) {
   if (c.company || c.gstin) L.push(`🧾 ${[c.company, c.gstin].filter(Boolean).join(" · ")}`);
   if (c.notes) L.push(`📝 ${c.notes}`);
   L.push("", "Please confirm. I understand nothing is charged until you confirm.");
-  let msg = L.join("\n");
-  if (msg.length > 1800) msg = msg.slice(0, 1780) + "\n…(list continues, see order on site)";
-  return msg;
+  // Split on line boundaries at ~1500 chars so every part fits comfortably in a wa.me link.
+  const parts: string[] = [];
+  let cur: string[] = [];
+  let len = 0;
+  const flush = () => { if (cur.length) { parts.push(cur.join("\n")); cur = []; len = 0; } };
+  for (const line of L) {
+    const add = line.length + (cur.length ? 1 : 0);
+    if (cur.length && len + add > 1500) flush();
+    if (line.length > 1500) {
+      for (let i = 0; i < line.length; i += 1500) { flush(); parts.push(line.slice(i, i + 1500)); }
+      continue;
+    }
+    cur.push(line);
+    len += add;
+  }
+  flush();
+  if (parts.length > 1) return parts.map((p, i) => `(Part ${i + 1}/${parts.length})\n${p}`);
+  return parts.length ? parts : [""];
+}
+
+/** Kept for any caller that wants a single message. */
+export function orderMessage(ref: string, cart: CartItem[], c: Checkout) {
+  return orderMessages(ref, cart, c).join("\n\n");
 }

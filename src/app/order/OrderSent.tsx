@@ -6,7 +6,7 @@ import { inr } from "@/lib/pricing";
 import { useStore } from "@/lib/store";
 import { waLink } from "@/lib/whatsapp";
 
-type Last = { ref: string; msg: string; total: number; at: number };
+type Last = { ref: string; msg: string; msgs?: string[]; total: number; at: number };
 
 export function OrderSent() {
   const ref = useSearchParams().get("ref") ?? "";
@@ -31,13 +31,16 @@ export function OrderSent() {
         </p>
         {last && <p className="mt-4 text-lg num">Order total {inr(last.total)} + GST as applicable.</p>}
         <div className="mt-10 flex flex-wrap gap-3">
-          {last && (
-            <a href={waLink(last.msg)} target="_blank" rel="noopener noreferrer" className="btn bg-[#25D366] text-ink">
-              WhatsApp didn&rsquo;t open? Tap here
+          {last && (last.msgs?.length ? last.msgs : [last.msg]).map((m, i, arr) => (
+            <a key={i} href={waLink(m)} target="_blank" rel="noopener noreferrer" className="btn bg-[#25D366] text-ink">
+              {arr.length > 1 ? `Send part ${i + 1} of ${arr.length}` : "WhatsApp didn’t open? Tap here"}
             </a>
-          )}
+          ))}
           <a href="tel:+919811337624" className="btn btn-ink">Or call 98113 37624</a>
         </div>
+        {last && (last.msgs?.length ?? 1) > 1 && (
+          <p className="mt-3 text-sm font-semibold">Your order is long, so it is split into {last.msgs!.length} WhatsApp messages. Send each part to 98113 37624.</p>
+        )}
         <div className="mt-16 rounded-[32px] bg-white p-6 md:p-8">
           <p className="font-bold">Once you&rsquo;ve sent it</p>
           <p className="text-mute mt-1">Clear the cart so your next order starts fresh. (Your details stay saved on this phone.)</p>

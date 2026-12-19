@@ -16,6 +16,7 @@ const groups: { id: string; label: string; qa: [string, React.ReactNode][] }[] =
       ["How much notice do you need?", <>At least 24 hours for every bulk order. Slots inside 24 hours are blocked on the site. For a very large event (300+ guests) please give us 3 days.</>],
       ["Is there a minimum order?", <>Spreads start at {M.custom_spread.min_guests} guests. Thalis start at {M.custom_thali.min_plates} plates, including our Classic Veg and Classic Non-Veg Thalis.</>],
       ["How do I confirm?", <>Checkout opens WhatsApp with your order already typed. Send it to us at 98113 37624. We reply to confirm the menu, time and address. You can also call.</>],
+      ["Can I order individual meal boxes?", <>Yes. Our Meal Boxes are sealed single-person boxes for offices, shoots and events, from ₹199. Choose Classic, Deluxe or Budget boxes on the <Link href="/menu/#cat-meal-boxes">menu</Link>. Minimum 10 boxes and 24 hours&rsquo; notice.</>],
       ["Do you take orders on Tuesday?", <>We take orders any day on the site, but the kitchen is closed on Tuesdays, so Tuesday isn&rsquo;t available for delivery.</>],
     ],
   },
@@ -62,8 +63,8 @@ export default function FaqPage() {
       {groups.map((g) => (
         <section key={g.id}>
           <h2 id={g.id}>{g.label}</h2>
-          {g.qa.map(([q, a]) => (
-            <details key={q}>
+          {g.qa.map(([q, a], i) => (
+            <details key={q} id={`${g.id}-${i + 1}`} className="scroll-mt-24">
               <summary>{q}</summary>
               <div className="mt-3 text-[17px] text-ink/85">{a}</div>
             </details>

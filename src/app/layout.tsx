@@ -9,10 +9,30 @@ import { BIZ } from "@/lib/site";
 const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage", axes: ["opsz", "wdth"], display: "swap" });
 const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "swap" });
 
+const SITE = "https://arnabidutta.github.io/oberois-foods";
+const TITLE = "Oberoi's Foods · Tandoor & curries for every party";
+const DESC = "Order bulk tandoor, curries, meal boxes and custom thalis from Oberoi's, Defence Colony Flyover Market, New Delhi. Plan food for 10 to 500 guests in minutes. Free delivery within 7 km.";
+
 export const metadata: Metadata = {
-  title: { default: "Oberoi's Foods · Tandoor & curries for every party", template: "%s · Oberoi's Foods" },
-  description:
-    "Order bulk tandoor, curries and custom thalis from Oberoi's, Defence Colony Flyover Market, New Delhi. Plan food for 10 to 500 guests in minutes. Free delivery within 7 km.",
+  metadataBase: new URL(SITE),
+  title: { default: TITLE, template: "%s · Oberoi's Foods" },
+  description: DESC,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: SITE + "/",
+    siteName: "Oberoi's Foods",
+    title: TITLE,
+    description: DESC,
+    images: [{ url: SITE + "/og.jpg", width: 1200, height: 630, alt: "Oberoi's Foods — Feeding 10 or 500? Plan party food in 3 minutes." }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: [SITE + "/og.jpg"],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#E83036", width: "device-width", initialScale: 1 };
@@ -38,7 +58,8 @@ const jsonLd = {
     { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "12:00", closes: "23:30" },
   ],
   paymentAccepted: "Cash, UPI (GPay, Paytm)",
-  hasMenu: "menu/",
+  hasMenu: "https://arnabidutta.github.io/oberois-foods/menu/",
+  url: "https://arnabidutta.github.io/oberois-foods/",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

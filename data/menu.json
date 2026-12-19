@@ -772,6 +772,155 @@
    ]
   },
   {
+   "id": "meal-boxes",
+   "name": "Meal Boxes",
+   "groups": [
+    {
+     "diet": "veg",
+     "items": [
+      {
+       "name": "Classic Veg Box",
+       "prices": {
+        "single": 299
+       },
+       "display_name": "Classic Veg Box",
+       "contents": [
+        "Shahi Paneer or Kadai Paneer",
+        "Dal Makhani",
+        "3 Roti",
+        "Rice",
+        "Sweet",
+        "Raita",
+        "Achaar",
+        "Salad",
+        "Mint Chutney"
+       ]
+      },
+      {
+       "name": "Deluxe Veg Box",
+       "prices": {
+        "single": 379
+       },
+       "display_name": "Deluxe Veg Box",
+       "contents": [
+        "Paneer Butter Masala or Kadhai Paneer",
+        "Dal Makhani",
+        "Tava Chaap",
+        "3 Roti",
+        "Rice",
+        "Sweet",
+        "Raita",
+        "Achaar",
+        "Salad",
+        "Mint Chutney"
+       ]
+      },
+      {
+       "name": "Dal Makhani Budget Box",
+       "prices": {
+        "single": 199
+       },
+       "display_name": "Dal Makhani Budget Box",
+       "contents": [
+        "Dal Makhani",
+        "3 Roti or Rice",
+        "Boondi Raita",
+        "Salad",
+        "Mint Chutney",
+        "Achaar"
+       ]
+      },
+      {
+       "name": "Shahi Paneer Budget Box",
+       "prices": {
+        "single": 199
+       },
+       "display_name": "Shahi Paneer Budget Box",
+       "contents": [
+        "Shahi Paneer",
+        "3 Roti or Rice",
+        "Boondi Raita",
+        "Salad",
+        "Mint Chutney",
+        "Achaar"
+       ]
+      }
+     ]
+    },
+    {
+     "diet": "nonveg",
+     "items": [
+      {
+       "name": "Classic Chicken Box",
+       "prices": {
+        "single": 419
+       },
+       "display_name": "Classic Chicken Box",
+       "contents": [
+        "Butter Chicken",
+        "Dal Makhani",
+        "3 Roti",
+        "Rice",
+        "Sweet",
+        "Achaar",
+        "Raita",
+        "Salad",
+        "Mint Chutney"
+       ]
+      },
+      {
+       "name": "Deluxe Chicken Box",
+       "prices": {
+        "single": 499
+       },
+       "display_name": "Deluxe Chicken Box",
+       "contents": [
+        "Afghani Chicken",
+        "Butter Chicken or Kadhai Chicken",
+        "Dal Makhani",
+        "3 Roti",
+        "Rice",
+        "Sweet",
+        "Raita",
+        "Achaar",
+        "Salad",
+        "Mint Chutney"
+       ]
+      },
+      {
+       "name": "Butter Chicken Budget Box",
+       "prices": {
+        "single": 249
+       },
+       "display_name": "Butter Chicken Budget Box",
+       "contents": [
+        "Butter Chicken",
+        "3 Roti or Rice",
+        "Boondi Raita",
+        "Salad",
+        "Mint Chutney",
+        "Achaar"
+       ]
+      },
+      {
+       "name": "Biryani Box",
+       "prices": {
+        "single": 249
+       },
+       "display_name": "Biryani Box",
+       "contents": [
+        "Chicken Curry Biryani Rice",
+        "Boondi Raita",
+        "Salad",
+        "Mint Chutney",
+        "Achaar"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "special-thali",
    "name": "Special Thali",
    "groups": [

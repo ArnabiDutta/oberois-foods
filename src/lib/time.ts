@@ -51,7 +51,7 @@ export function buildDays(nowMs: number, count = 21): Day[] {
     const key = dateKey(p.y, p.m, p.day);
     days.push({
       key, y: p.y, m: p.m, day: p.day, wd: p.wd, closed, peak: PEAK.has(key), slots, available,
-      reason: closed ? "Closed on Tuesdays" : !available ? (i === 0 ? "Needs 24 h notice" : "Needs 24 h notice") : undefined,
+      reason: closed ? "Closed on Tuesdays" : !available ? "Needs 24 h notice" : undefined,
     });
   }
   return days;

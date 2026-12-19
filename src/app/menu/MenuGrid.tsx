@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { CATEGORIES } from "@/lib/menu";
 import { dishPrice, inr } from "@/lib/pricing";
+import { waLink } from "@/lib/whatsapp";
 import { DishImage, VegMark } from "@/components/ui";
 import { BestsellerActions } from "@/components/BestsellerActions";
 
@@ -72,6 +73,11 @@ export function MenuGrid() {
                     </dl>
                     {d.group === "presets" ? (
                       <p className="mt-auto pt-3 text-sm font-semibold">Order a day ahead · min 5 plates</p>
+                    ) : d.group === "boxes" ? (
+                      <div className="mt-auto pt-4">
+                        <p className="text-sm font-semibold">Minimum 10 boxes · 24 h notice</p>
+                        <a href={waLink(`Hi Oberoi's! I'd like to order ${d.displayName} meal boxes. Quantity: ___ boxes. Date & time: ___`)} target="_blank" rel="noopener noreferrer" className="btn btn-red mt-3 w-full !min-h-11 text-sm">Order meal boxes</a>
+                      </div>
                     ) : (
                       <div className="mt-auto"><BestsellerActions dishId={d.id} /></div>
                     )}

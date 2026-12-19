@@ -10,7 +10,7 @@ import { qtyLabel, suggest } from "@/lib/serving";
 import { useHydrated, useStore, type CartItem } from "@/lib/store";
 import { isSlotValid, slotLabel } from "@/lib/time";
 import { FREE_KM, SHOP, deliveryVerdict, geocode, haversineKm } from "@/lib/geo";
-import { orderMessage, orderRef, waLink } from "@/lib/whatsapp";
+import { orderMessages, orderRef, waLink } from "@/lib/whatsapp";
 import { BulkPrice } from "@/components/BulkPrice";
 import { DayPicker } from "@/components/DayPicker";
 import { DishImage, Odometer, Stepper, VegMark } from "@/components/ui";
@@ -55,11 +55,11 @@ export function CartView() {
       return;
     }
     const ref = orderRef();
-    const msg = orderMessage(ref, cart, { ...c, phone: c.phone.replace(/\D/g, "").slice(-10) });
+    const msgs = orderMessages(ref, cart, { ...c, phone: c.phone.replace(/\D/g, "").slice(-10) });
     try {
-      sessionStorage.setItem("oberois-last-order", JSON.stringify({ ref, msg, total: t.total, at: Date.now() }));
+      sessionStorage.setItem("oberois-last-order", JSON.stringify({ ref, msg: msgs[0], msgs, total: t.total, at: Date.now() }));
     } catch {}
-    window.open(waLink(msg), "_blank", "noopener");
+    window.open(waLink(msgs[0]), "_blank", "noopener");
     router.push(`/order/?ref=${ref}`);
   };
 

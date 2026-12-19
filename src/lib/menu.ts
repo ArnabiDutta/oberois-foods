@@ -7,6 +7,7 @@ export type PortionKey = "qtr" | "half" | "full" | "single" | "5pc" | "8pc";
 export type Portion = { key: PortionKey; label: string; base: number | null };
 
 export type BuilderGroup = "starters" | "mains" | "breads" | "rice" | "desserts" | "extras";
+export type DishGroup = BuilderGroup | "presets" | "boxes";
 
 export type Dish = {
   id: string;
@@ -14,7 +15,7 @@ export type Dish = {
   displayName: string;
   categoryId: string;
   categoryName: string;
-  group: BuilderGroup | "presets";
+  group: DishGroup;
   diet: Diet;
   bestseller: boolean;
   isNew: boolean;
@@ -34,7 +35,7 @@ const PORTION_LABEL: Record<PortionKey, string> = {
 const PORTION_ORDER: PortionKey[] = ["qtr", "half", "full", "5pc", "8pc", "single"];
 
 // menu.json category id -> builder group (BLUEPRINT §0.6b). Unknown ids fall back to "extras".
-const GROUP_BY_CATEGORY: Record<string, BuilderGroup | "presets"> = {
+const GROUP_BY_CATEGORY: Record<string, DishGroup> = {
   "tandoori-delight": "starters",
   platters: "starters",
   "rumali-rolls": "starters",
@@ -49,6 +50,7 @@ const GROUP_BY_CATEGORY: Record<string, BuilderGroup | "presets"> = {
   "extra-curry": "extras",
   soup: "extras",
   "special-thali": "presets",
+  "meal-boxes": "boxes",
 };
 
 export const GROUP_META: Record<BuilderGroup, { label: string; hint: string }> = {

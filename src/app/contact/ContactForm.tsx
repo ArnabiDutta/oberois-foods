@@ -5,6 +5,7 @@ import { waLink } from "@/lib/whatsapp";
 export function ContactForm() {
   const [f, setF] = useState({ name: "", phone: "", date: "", guests: "", msg: "" });
   const [touched, setTouched] = useState(false);
+  const [sent, setSent] = useState(false);
   const ok = f.name.trim() && /^[6-9]\d{9}$/.test(f.phone.replace(/\D/g, "").slice(-10));
   const send = (e: React.FormEvent) => {
     e.preventDefault();
@@ -12,6 +13,7 @@ export function ContactForm() {
     if (!ok) return;
     const text = `Hi Oberoi's! Event enquiry.\nName: ${f.name}\nPhone: ${f.phone}\nDate: ${f.date || "not fixed"}\nGuests: ${f.guests || "?"}\n${f.msg}`;
     window.open(waLink(text), "_blank", "noopener");
+    setSent(true);
   };
   const field = "field mt-1.5";
   return (
@@ -25,6 +27,7 @@ export function ContactForm() {
       <label className="block"><span className="font-semibold text-sm">Anything else</span><textarea rows={3} className={field} value={f.msg} onChange={(e) => setF({ ...f, msg: e.target.value })} /></label>
       {touched && !ok && <p className="text-red-deep font-semibold">Please add your name and a 10-digit mobile number.</p>}
       <button className="btn btn-red text-lg">Send on WhatsApp</button>
+      {sent && <p className="rounded-2xl bg-yellow-soft p-4 text-sm font-semibold">WhatsApp opened with your enquiry. Press send there and we&rsquo;ll reply to confirm. If it didn&rsquo;t open, <button type="button" className="underline" onClick={(e) => { e.preventDefault(); send(e as unknown as React.FormEvent); }}>tap here to try again</button>.</p>}
     </form>
   );
 }
